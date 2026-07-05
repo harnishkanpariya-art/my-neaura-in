@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harnish Kanpariya | CCC Professional Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== Custom cursor seal (decorative) ===== -->
+<div class="seal-watermark" aria-hidden="true">
+  <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="38"/></svg>
+</div>
+
+<!-- ===== NAVIGATION ===== -->
+<header class="site-header" id="siteHeader">
+  <div class="nav-wrap">
+    <a href="#home" class="logo">
+      <span class="logo-mark">CCC</span>
+      <span class="logo-text">Your Name</span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+</header>
+
+<!-- ===== HOME / HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <p class="eyebrow">Course on Computer Concepts &mdash; Certified</p>
+    <h1 class="hero-title">Harnish Kanpariya</h1>
+    <p class="hero-role">Computer Concepts Professional</p>
+    <p class="hero-welcome">Welcome to my professional portfolio. This site documents my CCC training,
+      practical projects, and certifications &mdash; built to show real, hands-on computer proficiency.</p>
+    <div class="hero-actions">
+      <a href="assets/resume.pdf" class="btn btn-primary" download>Download Resume</a>
+      <a href="#projects" class="btn btn-ghost">View Projects</a>
+    </div>
+  </div>
+  <div class="hero-photo-frame">
+    <div class="photo-placeholder">
+      <img src="assets/profile-photo.jpg" alt="Your Name" id="profilePhoto" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+      <div class="photo-fallback">Add your photo:<br><code>assets/profile-photo.jpg</code></div>
+    </div>
+    <svg class="frame-ring" viewBox="0 0 200 200"><circle cx="100" cy="100" r="96"/></svg>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"></div>
+
+<!-- ===== ABOUT ===== -->
+<section class="section" id="about">
+  <p class="section-eyebrow">01 &mdash; About</p>
+  <h2 class="section-title">About Me</h2>
+
+  <div class="about-grid">
+    <div class="about-block">
+      <h3>Introduction</h3>
+      <p>I am a Course on Computer Concepts (CCC) certified individual with practical, hands-on
+        experience across office productivity tools, internet applications, and digital file
+        management. This portfolio brings together the projects and certificates I completed
+        during my training.</p>
+    </div>
+    <div class="about-block">
+      <h3>Career Objective</h3>
+      <p>To apply my computer proficiency &mdash; in office software, internet-based tools, and
+        digital documentation &mdash; toward a role where accuracy, efficiency, and continuous
+        learning are valued. I aim to grow into positions that combine administrative and
+        computer-based work.</p>
+    </div>
+    <div class="about-block info-card">
+      <h3>Personal Information</h3>
+      <ul class="info-list">
+        <li><span>Full Name</span><strong>Harnish Kanpariya</strong></li>
+        <li><span>Date of Birth</span><strong>05 / 07 / 2008</strong></li>
+        <li><span>Gender</span><strong>&mdash;</strong>Male</li>
+        <li><span>Nationality</span><strong>Indian</strong></li>
+        <li><span>Languages</span><strong>Gujarati, Hindi, English</strong></li>
+        <li><span>Address</span><strong>Surat, Gujarat, India</strong></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"></div>
+
+<!-- ===== SKILLS ===== -->
+<section class="section" id="skills">
+  <p class="section-eyebrow">02 &mdash; Skills</p>
+  <h2 class="section-title">Skills</h2>
+  <p class="section-lead">Core competencies developed through CCC coursework and practical application.</p>
+
+  <div class="skills-grid" id="skillsGrid">
+    <!-- populated by script.js, static fallback below for no-JS -->
+    <div class="skill-chip"><span class="skill-name">MS Word</span><div class="skill-bar"><div style="width:90%"></div></div></div>
+    <div class="skill-chip"><span class="skill-name">MS Excel</span><div class="skill-bar"><div style="width:85%"></div></div></div>
+    <div class="skill-chip"><span class="skill-name">MS PowerPoint</span><div class="skill-bar"><div style="width:88%"></div></div></div>
+    <div class="skill-chip"><span class="skill-name">Internet</span><div class="skill-bar"><div style="width:95%"></div></div></div>
+    <div class="skill-chip"><span class="skill-name">Email</span><div class="skill-bar"><div style="width:92%"></div></div></div>
+    <div class="skill-chip"><span class="skill-name">Windows</span><div class="skill-bar"><div style="width:90%"></div></div></div>
+    <div class="skill-chip"><span class="skill-name">File Management</span><div class="skill-bar"><div style="width:87%"></div></div></div>
+    <div class="skill-chip"><span class="skill-name">Google Docs</span><div class="skill-bar"><div style="width:80%"></div></div></div>
+    <div class="skill-chip"><span class="skill-name">Google Sheets</span><div class="skill-bar"><div style="width:80%"></div></div></div>
+    <div class="skill-chip"><span class="skill-name">Typing</span><div class="skill-bar"><div style="width:75%"></div></div></div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"></div>
+
+<!-- ===== PROJECTS ===== -->
+<section class="section" id="projects">
+  <p class="section-eyebrow">03 &mdash; Projects</p>
+  <h2 class="section-title">Projects</h2>
+  <p class="section-lead">Practical work completed as part of CCC training.</p>
+
+  <div class="projects-grid">
+    <article class="project-card">
+      <div class="project-index">01</div>
+      <h3>Resume Design</h3>
+      <p>A formatted, print-ready resume created in MS Word using styles, tables, and layout tools.</p>
+      <a href="#" class="project-link">View file &rarr;</a>
+    </article>
+    <article class="project-card">
+      <div class="project-index">02</div>
+      <h3>Excel Marksheet</h3>
+      <p>Student marksheet built in MS Excel with automated formulas for totals, percentage, and grade.</p>
+      <a href="#" class="project-link">View file &rarr;</a>
+    </article>
+    <article class="project-card">
+      <div class="project-index">03</div>
+      <h3>Invoice</h3>
+      <p>A professional invoice template with itemized billing, tax calculation, and totals in Excel.</p>
+      <a href="#" class="project-link">View file &rarr;</a>
+    </article>
+    <article class="project-card">
+      <div class="project-index">04</div>
+      <h3>PowerPoint Presentation</h3>
+      <p>A multi-slide presentation covering a chosen topic, using transitions, layouts, and visuals.</p>
+      <a href="#" class="project-link">View file &rarr;</a>
+    </article>
+    <article class="project-card">
+      <div class="project-index">05</div>
+      <h3>CCC Practical</h3>
+      <p>Combined practical exercise covering file handling, internet usage, and office tool integration.</p>
+      <a href="#" class="project-link">View file &rarr;</a>
+    </article>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"></div>
+
+<!-- ===== CERTIFICATES ===== -->
+<section class="section" id="certificates">
+  <p class="section-eyebrow">04 &mdash; Certificates</p>
+  <h2 class="section-title">Certificates</h2>
+  <p class="section-lead">Official certifications earned upon completion of training.</p>
+
+  <div class="cert-grid">
+    <div class="cert-card">
+      <div class="cert-seal">
+        <svg viewBox="0 0 120 120">
+          <circle cx="60" cy="60" r="54" class="seal-outer"/>
+          <circle cx="60" cy="60" r="44" class="seal-inner"/>
+          <text x="60" y="56" text-anchor="middle" class="seal-text">CCC</text>
+          <text x="60" y="72" text-anchor="middle" class="seal-text-sm">CERTIFIED</text>
+        </svg>
+      </div>
+      <h3>CCC Certificate</h3>
+      <p>Course on Computer Concepts &mdash; issued upon successful completion of the course and practical exam.</p>
+      <a href="assets/ccc-certificate.pdf" class="project-link" download>Download &rarr;</a>
+    </div>
+    <div class="cert-card">
+      <div class="cert-seal">
+        <svg viewBox="0 0 120 120">
+          <circle cx="60" cy="60" r="54" class="seal-outer"/>
+          <circle cx="60" cy="60" r="44" class="seal-inner"/>
+          <text x="60" y="56" text-anchor="middle" class="seal-text">MS</text>
+          <text x="60" y="72" text-anchor="middle" class="seal-text-sm">OFFICE</text>
+        </svg>
+      </div>
+      <h3>MS Office Certificate</h3>
+      <p>Certification covering proficiency in Word, Excel, and PowerPoint.</p>
+      <a href="assets/ms-office-certificate.pdf" class="project-link" download>Download &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"></div>
+
+<!-- ===== GALLERY ===== -->
+<section class="section" id="gallery">
+  <p class="section-eyebrow">05 &mdash; Gallery</p>
+  <h2 class="section-title">Gallery</h2>
+  <p class="section-lead">Snapshots of project work and certificates.</p>
+
+  <div class="gallery-tabs">
+    <button class="tab-btn active" data-tab="projectImgs">Project Images</button>
+    <button class="tab-btn" data-tab="certImgs">Certificate Images</button>
+  </div>
+
+  <div class="gallery-grid" id="projectImgs">
+    <div class="gallery-item"><img src="assets/gallery/project-1.jpg" alt="Project image 1" loading="lazy"></div>
+    <div class="gallery-item"><img src="assets/gallery/project-2.jpg" alt="Project image 2" loading="lazy"></div>
+    <div class="gallery-item"><img src="assets/gallery/project-3.jpg" alt="Project image 3" loading="lazy"></div>
+  </div>
+  <div class="gallery-grid" id="certImgs" style="display:none;">
+    <div class="gallery-item"><img src="assets/gallery/cert-1.jpg" alt="Certificate image 1" loading="lazy"></div>
+    <div class="gallery-item"><img src="assets/gallery/cert-2.jpg" alt="Certificate image 2" loading="lazy"></div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"></div>
+
+<!-- ===== CONTACT ===== -->
+<section class="section" id="contact">
+  <p class="section-eyebrow">06 &mdash; Contact</p>
+  <h2 class="section-title">Get In Touch</h2>
+
+  <div class="contact-grid">
+    <form class="contact-form" id="contactForm">
+      <label>Name
+        <input type="text" name="name" required>
+      </label>
+      <label>Email
+        <input type="email" name="email" required>
+      </label>
+      <label>Message
+        <textarea name="message" rows="5" required></textarea>
+      </label>
+      <button type="submit" class="btn btn-primary">Send Message</button>
+      <p class="form-note" id="formNote"></p>
+    </form>
+
+    <div class="contact-details">
+      <div class="contact-item">
+        <span class="contact-label">Email</span>
+        <a href="mailto:your.email@example.com">your.email@example.com</a>
+      </div>
+      <div class="contact-item">
+        <span class="contact-label">Phone</span>
+        <a href="tel:+919999999999">+91 99999 99999</a>
+      </div>
+      <div class="contact-item">
+        <span class="contact-label">Location</span>
+        <span>Surat, Gujarat, India</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="logo-mark">CCC</span>
+      <p>Your Name<br>Certified Computer Concepts Professional</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="#home">Home</a>
+      <a href="#about">About Me</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer-social">
+      <h4>Social Media</h4>
+      <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="#" target="_blank" rel="noopener"><div id="harnish_77"></div></a>
+      <a href="#" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> Your Name. All rights reserved.</p>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTop" aria-label="Scroll to top">&uarr;</button>
+
+<script src="script.js"></script>
+</body>
+</html>
